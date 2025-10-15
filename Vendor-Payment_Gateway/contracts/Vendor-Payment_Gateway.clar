@@ -36,7 +36,6 @@
         registered-at: uint
     }
 )
-
 ;; Payment Records
 (define-map payments
     uint ;; payment-id
