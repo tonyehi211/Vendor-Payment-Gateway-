@@ -128,7 +128,6 @@
         )
     )
 )
-
 ;; Deactivate vendor (only owner)
 (define-public (deactivate-vendor (vendor principal))
     (begin
