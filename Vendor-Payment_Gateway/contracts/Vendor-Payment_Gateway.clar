@@ -188,7 +188,6 @@
         (ok payment-id)
     )
 )
-
 ;; Complete payment (vendor or contract owner can complete)
 (define-public (complete-payment (payment-id uint))
     (let (
