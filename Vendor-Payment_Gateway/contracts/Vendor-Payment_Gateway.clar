@@ -230,7 +230,6 @@
         (ok true)
     )
 )
-
 ;; Cancel payment (only customer or contract owner before completion)
 (define-public (cancel-payment (payment-id uint))
     (let (
