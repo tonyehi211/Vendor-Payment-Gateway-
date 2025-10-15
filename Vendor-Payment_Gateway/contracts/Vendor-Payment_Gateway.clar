@@ -142,7 +142,6 @@
         )
     )
 )
-
 ;; Activate vendor (only owner)
 (define-public (activate-vendor (vendor principal))
     (begin
