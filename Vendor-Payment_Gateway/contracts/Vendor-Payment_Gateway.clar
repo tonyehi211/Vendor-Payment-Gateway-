@@ -156,7 +156,6 @@
         )
     )
 )
-
 ;; Create a payment (customer initiates)
 (define-public (create-payment (vendor principal) (amount uint) (metadata (string-ascii 256)))
     (let (
