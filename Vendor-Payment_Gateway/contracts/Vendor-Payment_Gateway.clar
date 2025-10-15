@@ -50,7 +50,6 @@
         metadata: (string-ascii 256)
     }
 )
-
 ;; Customer Payment History
 (define-map customer-payments
     {customer: principal, nonce: uint}
