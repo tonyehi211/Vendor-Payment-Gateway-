@@ -111,7 +111,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new vendor
 (define-public (register-vendor)
     (let ((vendor tx-sender))
