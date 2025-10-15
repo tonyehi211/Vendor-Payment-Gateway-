@@ -257,7 +257,6 @@
         (ok true)
     )
 )
-
 ;; Refund payment (only vendor or contract owner after completion)
 (define-public (refund-payment (payment-id uint))
     (let (
@@ -297,7 +296,6 @@
         (ok true)
     )
 )
-
 ;; Update platform fee (only owner)
 (define-public (set-platform-fee (new-fee uint))
     (begin
